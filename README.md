@@ -1,2 +1,28 @@
-# KG-to-text-fine-tuning-prompting-rag
-Fine-Tuning, Prompting, RAG: How do Knowledge Graph-to-Russian Text Generation Models generalise to Out-of-Distribution Data?
+# Fine-Tuning, Prompting and RAG for Knowledge Graph-to-Russian Text Generation. How do these Methods generalise to Out-of-Distribution Data?
+
+This repository is for our paper accepted for INLG 2025. We provide the following components:
+
+* Some scripts for Wikipedia texts extraction as well as scripts used to create blocks for RAG.
+* The code and additional files to run prompting and RAG models
+
+
+## Interno model
+
+We run Interno model using their original [code repository](https://github.com/Ivan30003/webnlg_interno)
+
+Our json format needs to be transformed for Interno json format with the script `testsets/transform_our_json_to_interno.py`. To run the model with and without labels (or "link information"), one should follow Interno instructions in their repository.
+
+
+## NG-500 test set
+
+The NG-500 test set is [to be] available at [https://webnlghost.loria.fr/](https://webnlghost.loria.fr/). 
+
+
+
+
+## Citation
+
+If you find this repository useful, please cite our paper:
+
+[TODO]
+
