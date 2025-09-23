@@ -20,12 +20,25 @@ Our json format needs to be transformed for Interno json format with the script 
 
 ## NG-500 test set
 
-The NG-500 test set is [to be] available at [https://webnlghost.loria.fr/](https://webnlghost.loria.fr/). 
+The NG-500 test set is available at [https://webnlghost.loria.fr/](https://webnlghost.loria.fr/). 
 
 
 ## Citation
 
 If you find this repository useful, please cite our paper:
 
-[TODO]
+```bibtex
+
+@inproceedings{nikiforovskaya-2025-rag-rdf,
+    title = "Fine-Tuning, Prompting and RAG for Knowledge Graph-to-Russian Text
+Generation. How do these Methods generalise to Out-of-Distribution Data?",
+    author = "Nikiforovskaya, Anna and Soto-Martinez,William and Chapple,Evan and Gardent, Claire",
+    booktitle = "Proceedings of the 18th International Natural Language Generation Conference",
+    month = nov,
+    year = "2025",
+    address = "Hanoi, Vietnam",
+    publisher = "Association for Computational Linguistics",
+    
+}
+```
 
