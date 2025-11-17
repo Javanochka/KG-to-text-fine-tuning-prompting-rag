@@ -29,16 +29,23 @@ If you find this repository useful, please cite our paper:
 
 ```bibtex
 
-@inproceedings{nikiforovskaya-2025-rag-rdf,
-    title = "Fine-Tuning, Prompting and RAG for Knowledge Graph-to-Russian Text
-Generation. How do these Methods generalise to Out-of-Distribution Data?",
-    author = "Nikiforovskaya, Anna and Soto-Martinez,William and Chapple,Evan and Gardent, Claire",
+@inproceedings{nikiforovskaya-etal-2025-fine,
+    title = "Fine-Tuning, Prompting and {RAG} for Knowledge Graph-to-{R}ussian Text Generation. How do these Methods generalise to Out-of-Distribution Data?",
+    author = "Nikiforovskaya, Anna  and
+      Soto Martinez, William Eduardo  and
+      Chapple, Evan Parker Kelly  and
+      Gardent, Claire",
+    editor = "Flek, Lucie  and
+      Narayan, Shashi  and
+      Phương, L{\^e} Hồng  and
+      Pei, Jiahuan",
     booktitle = "Proceedings of the 18th International Natural Language Generation Conference",
-    month = nov,
+    month = oct,
     year = "2025",
     address = "Hanoi, Vietnam",
     publisher = "Association for Computational Linguistics",
-    
-}
-```
+    url = "https://aclanthology.org/2025.inlg-main.26/",
+    pages = "419--448",
+    }
 
+```
